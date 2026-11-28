@@ -2,7 +2,7 @@ import Header from '../Components/Header'
 
 const Home = () => {
   return (
-    <div><Header/></div>
+    <div className='bg-black text-white'><Header/></div>
   )
 }
 
