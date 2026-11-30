@@ -1,7 +1,5 @@
 import { useSelector } from "react-redux";
-
-const menuItems = ["Home", "Shorts", "Subscriptions", "Sports", "Podcasts"];
-
+import { SIDE_MENU_ITEMS } from "../utils/constants";
 const Menu = () => {
   const isMenuOpen = useSelector((store) => store.appConfig?.isMenuOpen);
   return (
@@ -9,7 +7,7 @@ const Menu = () => {
       className={`bg-gray-400 bg-opacity-10 transition-all duration-200 h-screen overflow-hidden
         ${isMenuOpen ? "w-48" : "w-0"}`}
     >
-      {menuItems.map((item) => (
+      {SIDE_MENU_ITEMS.map((item) => (
         <div key={item} className="px-2 py-1 hover:cursor-pointer">
           {item}
         </div>

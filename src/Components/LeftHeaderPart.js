@@ -11,12 +11,12 @@ const LeftHeaderPart = () => {
   return (
     <>
       {" "}
-      <img
-        src={menu}
-        alt="test"
-        className="h-4 md:h-5 hover:cursor-pointer"
+      <div
+        className="p-2 rounded-full hover:bg-gray-400 hover:cursor-pointer"
         onClick={onClickMenu}
-      />
+      >
+        <img src={menu} alt="test" className="h-4 md:h-5" />
+      </div>
       <img src={headerLogo} alt="test" className="w-24 md:w-32" />
     </>
   );
