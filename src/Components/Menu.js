@@ -8,7 +8,10 @@ const Menu = () => {
         ${isMenuOpen ? "w-48" : "w-0"}`}
     >
       {SIDE_MENU_ITEMS.map((item) => (
-        <div key={item} className="px-2 py-1 hover:cursor-pointer">
+        <div
+          key={item}
+          className="text-sm p-2 hover:cursor-pointer hover:bg-gray-400 hover:bg-opacity-10"
+        >
           {item}
         </div>
       ))}
