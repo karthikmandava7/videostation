@@ -1,14 +1,14 @@
 import Header from "../Components/Header";
-import HomeBody from "../Components/HomeBody";
 import Menu from "../Components/Menu";
+import HomeBody from "../Components/HomeBody";
 
 const Home = () => {
   return (
-    <div className="bg-black text-white h-screen">
+    <div className="bg-black text-white max-h-full">
       <Header />
-      <div className="flex gap-5">
+      <div className="flex gap-2 mt-2">
         <Menu />
-        <HomeBody />
+        <HomeBody/>
       </div>
     </div>
   );
