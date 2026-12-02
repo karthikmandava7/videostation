@@ -1,9 +1,30 @@
-import React from 'react'
+import { useLocation } from "react-router";
+import { useSearchParams } from "react-router";
 
 const VideoPlayCard = () => {
-  return (
-    <div>VideoPlayCard</div>
-  )
-}
+  const [searchParams] = useSearchParams();
+  const location = useLocation();
+  console.log(location.state);
 
-export default VideoPlayCard
+  const videoURL = "https://www.youtube.com/embed/" + searchParams.get("v") + '?autoplay=1&mute=1';
+  return (
+    <div className="p-3 w-[70%]">
+      <iframe
+      className="w-[100%] aspect-video"
+        src={videoURL}
+        title="YouTube video player"
+        frameBorder="0"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        referrerPolicy="strict-origin-when-cross-origin"
+        allowFullScreen
+      ></iframe>
+      <h1 className="text-xl mt-2">{location.state?.localized?.title}</h1>
+      <h2 className="text-sm mt-2">{location.state?.channelTitle}</h2>
+      <div className="mt-3 bg-[#242424] p-2 rounded-lg">
+        <p>{location.state?.localized?.description}</p>
+      </div>
+    </div>
+  );
+};
+
+export default VideoPlayCard;

@@ -9,9 +9,8 @@ const Menu = () => {
         ${isMenuOpen ? "w-48" : "w-0"}`}
     >
       {SIDE_MENU_ITEMS.map((item) => (
-        <Link to={item.path}>
+        <Link to={item.path} key={item?.name}>
         <div
-          key={item?.name}
           className="text-sm p-2 hover:cursor-pointer hover:bg-gray-400 hover:bg-opacity-10"
         >
           {item?.name}
