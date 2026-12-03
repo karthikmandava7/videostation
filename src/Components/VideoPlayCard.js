@@ -1,16 +1,20 @@
+import { useState } from "react";
 import { useLocation } from "react-router";
 import { useSearchParams } from "react-router";
 
 const VideoPlayCard = () => {
   const [searchParams] = useSearchParams();
+  const [showMore, setShowMore] = useState(false);
   const location = useLocation();
-  console.log(location.state);
 
-  const videoURL = "https://www.youtube.com/embed/" + searchParams.get("v") + '?autoplay=1&mute=1';
+  const videoURL =
+    "https://www.youtube.com/embed/" +
+    searchParams.get("v") +
+    "?autoplay=1&mute=1";
   return (
     <div className="p-3 w-[70%]">
       <iframe
-      className="w-[100%] aspect-video"
+        className="w-[100%] aspect-video"
         src={videoURL}
         title="YouTube video player"
         frameBorder="0"
@@ -21,7 +25,15 @@ const VideoPlayCard = () => {
       <h1 className="text-xl mt-2">{location.state?.localized?.title}</h1>
       <h2 className="text-sm mt-2">{location.state?.channelTitle}</h2>
       <div className="mt-3 bg-[#242424] p-2 rounded-lg">
-        <p>{location.state?.localized?.description}</p>
+        <p className={showMore ? "" : "line-clamp-4"}>
+          {location.state?.localized?.description}
+        </p>
+        <button
+          className="font-semibold mt-2 hover:text-gray-300"
+          onClick={() => setShowMore(!showMore)}
+        >
+          {showMore ? "Show less" : "Show more"}
+        </button>
       </div>
     </div>
   );
