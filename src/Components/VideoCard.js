@@ -5,9 +5,13 @@ const VideoCard = ({ info }) => {
   const { snippet, statistics } = info;
   const { thumbnails } = snippet;
   return (
-    <Link to={"/watch?v=" + info.id} state={snippet}>
-      <div className="w-80 mx-1 my-0 cursor-pointer hover:bg-red-300 p-2 hover:bg-opacity-15 hover:rounded-md">
-        <img src={thumbnails?.high?.url} alt="logo" />
+    <div className="w-full md:w-80 my-0 cursor-pointer hover:bg-red-300 p-4 hover:p-0 hover:bg-opacity-15 hover:rounded-xl">
+      <Link to={"/watch?v=" + info.id} state={snippet}>
+        <img
+          className="w-full aspect-video object-cover"
+          src={thumbnails?.high?.url}
+          alt="logo"
+        />
         <h1 className="text-base mt-2 line-clamp-2">
           {snippet?.localized?.title}
         </h1>
@@ -17,8 +21,8 @@ const VideoCard = ({ info }) => {
             <h2 className="text-sm mt-2">{viewCount(statistics?.viewCount)}</h2>
           ) : null}
         </div>
-      </div>
-    </Link>
+      </Link>
+    </div>
   );
 };
 
