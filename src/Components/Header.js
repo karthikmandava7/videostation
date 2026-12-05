@@ -78,8 +78,8 @@ const Header = () => {
             className="fixed bg-white text-black mt-1 ml-2 p-2 rounded-md w-1/4"
             ref={dropdownRef}
           >
-            {results.map((text) => (
-              <p className="p-1 hover:bg-gray-100">{text}</p>
+            {results.map((text, index) => (
+              <p key={index} className="p-1 hover:bg-gray-100">{text}</p>
             ))}
           </div>
         )}
