@@ -1,7 +1,11 @@
 import React, { useEffect, useRef, useState } from "react";
 import { SEARCH_API } from "../utils/constants";
+import { useDispatch, useSelector } from "react-redux";
+import { cacheSearch } from "../store/searchSlice";
 
 const SearchBar = () => {
+  const dispatch = useDispatch();
+  const searchData = useSelector((store) => store.searchData);
   const [query, setQuery] = useState("");
   const [showSuggest, setShowSuggest] = useState(false);
   const [results, setResults] = useState(null);
@@ -12,10 +16,15 @@ const SearchBar = () => {
       setShowSuggest(false);
       return;
     }
+    if (searchData && searchData[query]) {
+      setResults(searchData[query]);
+      return;
+    }
     const response = await fetch(SEARCH_API + querySearch);
     const data = await response.json();
     if (Array.isArray(data) && data.length >= 2) {
       setResults(data[1]);
+      dispatch(cacheSearch({ [query]: data[1] }));
     }
   };
 

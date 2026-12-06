@@ -1,9 +1,11 @@
 import { configureStore } from "@reduxjs/toolkit";
-import appConfigReducer from './configSlice'
+import appConfigReducer from './configSlice';
+import searchReducer from './searchSlice';
 
 const appStore = configureStore({
     reducer: {
-        appConfig: appConfigReducer
+        appConfig: appConfigReducer,
+        searchData: searchReducer
     }
 });
 
