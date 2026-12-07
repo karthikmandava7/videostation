@@ -1,0 +1,154 @@
+
+[
+  {
+    "id": 1,
+    "user": "John",
+    "text": "This movie is absolutely amazing!",
+    "likes": 25,
+    "replies": [
+      {
+        "id": 2,
+        "user": "David",
+        "text": "I completely agree. The storyline is fantastic.",
+        "likes": 12,
+        "replies": [
+          {
+            "id": 3,
+            "user": "Mike",
+            "text": "Especially the climax!",
+            "likes": 8,
+            "replies": [
+              {
+                "id": 4,
+                "user": "David",
+                "text": "Yes! I wasn't expecting that twist.",
+                "likes": 3,
+                "replies": []
+              }
+            ]
+          },
+          {
+            "id": 5,
+            "user": "Sarah",
+            "text": "The background music was great too.",
+            "likes": 6,
+            "replies": []
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "user": "Alex",
+        "text": "I think the first half was a little slow.",
+        "likes": 4,
+        "replies": [
+          {
+            "id": 7,
+            "user": "John",
+            "text": "True, but the second half made up for it.",
+            "likes": 5,
+            "replies": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "user": "Emma",
+    "text": "Can someone recommend similar movies?",
+    "likes": 10,
+    "replies": [
+      {
+        "id": 9,
+        "user": "Chris",
+        "text": "You should definitely watch Inception.",
+        "likes": 7,
+        "replies": [
+          {
+            "id": 10,
+            "user": "Emma",
+            "text": "Already watched it. One of my favourites!",
+            "likes": 2,
+            "replies": []
+          }
+        ]
+      },
+      {
+        "id": 11,
+        "user": "Robert",
+        "text": "Try Interstellar as well.",
+        "likes": 9,
+        "replies": []
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "user": "Sophia",
+    "text": "The cinematography deserves an award.",
+    "likes": 32,
+    "replies": [
+      {
+        "id": 13,
+        "user": "Daniel",
+        "text": "Absolutely! Every frame looks beautiful.",
+        "likes": 11,
+        "replies": [
+          {
+            "id": 14,
+            "user": "Sophia",
+            "text": "The director really did a great job.",
+            "likes": 4,
+            "replies": [
+              {
+                "id": 15,
+                "user": "Daniel",
+                "text": "Looking forward to their next project.",
+                "likes": 1,
+                "replies": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "user": "Ryan",
+    "text": "I didn't really enjoy the ending.",
+    "likes": 3,
+    "replies": [
+      {
+        "id": 17,
+        "user": "Olivia",
+        "text": "Why? I thought it was perfect.",
+        "likes": 6,
+        "replies": [
+          {
+            "id": 18,
+            "user": "Ryan",
+            "text": "I was expecting a different conclusion.",
+            "likes": 2,
+            "replies": []
+          },
+          {
+            "id": 19,
+            "user": "Olivia",
+            "text": "That's what makes it interesting!",
+            "likes": 3,
+            "replies": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "user": "Peter",
+    "text": "Watched this movie twice already.",
+    "likes": 18,
+    "replies": []
+  }
+]

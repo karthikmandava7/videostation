@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { useLocation } from "react-router";
 import { useSearchParams } from "react-router";
+import CommentsView from "./CommentsView";
 
 const VideoPlayCard = () => {
   const [searchParams] = useSearchParams();
@@ -25,7 +26,7 @@ const VideoPlayCard = () => {
       <h1 className="text-xl mt-2">{location.state?.localized?.title}</h1>
       <h2 className="text-sm mt-2">{location.state?.channelTitle}</h2>
       <div className="mt-3 bg-[#242424] p-2 rounded-lg">
-        <p className={showMore ? "" : "line-clamp-4"}>
+        <p className={showMore ? "" : "line-clamp-3"}>
           {location.state?.localized?.description}
         </p>
         <button
@@ -35,6 +36,7 @@ const VideoPlayCard = () => {
           {showMore ? "Show less" : "Show more"}
         </button>
       </div>
+      <CommentsView/>
     </div>
   );
 };
