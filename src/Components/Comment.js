@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { USER_AVATAR } from "../utils/constants";
 
 const Comment = ({ comment }) => {
   const [showReplies, setShowReplies] = useState(false);
@@ -10,7 +11,7 @@ const Comment = ({ comment }) => {
       <div className="flex gap-2">
         <img
           className="w-8 aspect-auto"
-          src="https://yt3.ggpht.com/bQxeArwRAm6KzlPvLjvKwqVltjq45nJdla3m8Tdnp0Mhu0oXcOjzgmuQTbX1fxYXJFkABEIWRg=s88-c-k-c0x00ffffff-no-rj"
+          src={USER_AVATAR}
           alt="logo"
         />
         <div>{comment?.user}</div>
