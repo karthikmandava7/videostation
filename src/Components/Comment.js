@@ -21,7 +21,7 @@ const Comment = ({ comment }) => {
       {isCommentHasReplies ? (
         <div>
           <button
-            className="text-green-600 ml-8"
+            className={`ml-8 text-sm ${showReplies ? "text-green-600" : "text-blue-500"}`}
             onClick={() => setShowReplies(!showReplies)}
           >
             {showReplies ? "Hide Repleis" : "Show Replies"}
